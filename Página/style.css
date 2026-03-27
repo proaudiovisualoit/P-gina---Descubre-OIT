@@ -1,0 +1,238 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Calibri', sans-serif;
+}
+
+body {
+  background: url("marca-agua-fondo-blanco.png") no-repeat center center/cover;
+  height: 100vh;
+}
+
+body {
+  display: flex;
+  justify-content: center;  /* centra horizontal */
+  align-items: center;      /* centra vertical */
+  height: 100vh;
+}
+
+/* Fondo animado */
+.background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 30%, #ffffff, transparent),
+              radial-gradient(circle at 80% 70%, #ff6a00, transparent);
+  opacity: 0.2;
+  animation: moveBg 10s infinite alternate;
+}
+
+@keyframes moveBg {
+  from { transform: scale(1); }
+  to { transform: scale(1.2); }
+}
+
+/* Contenedor tipo celular */
+.phone {
+  width: 350px;
+  height: 730px;
+  background: linear-gradient(160deg, #e2e2e2, #ffffff);
+  border-radius: 35px;
+  padding: 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  position: relative;
+  z-index: 2;
+}
+
+.logo {
+  width: 250px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+.header p {
+  font-size: 83%;
+  color: black;
+}
+
+/* Menú */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Tarjetas */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* Contenedor de redes */
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+
+/* Íconos redes */
+.socials a {
+  width: 40px;
+  height: 40px;
+  background: rgba(0,0,0,0.1);
+  color: #2f3c8f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.socials a:nth-child(1):hover { background: #E1306C; } /* Instagram */
+.socials a:nth-child(2):hover { background: #1877F2; } /* Facebook */
+.socials a:nth-child(3):hover { background: #FF0000; } /* YouTube */
+
+/* Hover */
+.socials a:hover {
+  transform: translateY(-3px) scale(1.1);
+  background: #2f3c8f;
+  color: white;
+}
+
+/* Texto footer */
+.footer-text {
+  font-size: 11px;
+  color: #555;
+  margin-top: 5px;
+  font-weight: 700;
+  font-family: 'calibri';
+}
+
+.highlight {
+  font-weight: 700;
+  color: #2f3c8f;
+  letter-spacing: 0.5px;
+  font-size: 79%;
+
+}
+.card {
+  background: #2f3c8f; /* azul como tu diseño */
+  color: white;
+  text-decoration: none;
+  padding: 18px 20px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.card:hover i {
+  transform: rotate(10deg) scale(1.2);
+}
+
+/* Íconos */
+.card i {
+  font-size: 18px;
+  background: rgba(255,255,255,0.15);
+  padding: 10px;
+  border-radius: 8px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hover elegante */
+.card:hover {
+  transform: translateY(-2px);
+  background: #3b49a5;
+}
+
+/* Click efecto */
+.card:active {
+  transform: scale(0.98);
+}
+/* Iconos */
+.card i {
+  font-size: 20px;
+}
+
+/* Hover */
+.card:hover {
+  transform: translateY(-3px) scale(1.02);
+  background: black;
+}
+
+/* Click efecto */
+.card:active {
+  transform: scale(0.97);
+}
+
+/* Animación entrada */
+.card {
+  animation: fadeUp 0.6s ease forwards;
+  opacity: 0;
+}
+
+.card:nth-child(1) { animation-delay: 0.1s; }
+.card:nth-child(2) { animation-delay: 0.2s; }
+.card:nth-child(3) { animation-delay: 0.3s; }
+.card:nth-child(4) { animation-delay: 0.4s; }
+.card:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Botón flotante WhatsApp */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  font-size: 24px;
+  padding: 15px;
+  border-radius: 50%;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+  z-index: 3;
+  transition: 0.3s;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
